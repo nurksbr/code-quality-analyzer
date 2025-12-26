@@ -118,20 +118,14 @@ export default function Home() {
               <p className="text-xs text-muted">AI Destekli Kod Kalite Analizi</p>
             </div>
           </div>
-          <div className="flex items-center gap-3">
-            <div className="hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-full bg-card border border-border">
-              <Sparkles size={14} className="text-primary" />
-              <span className="text-xs text-muted">GPT-4o</span>
-            </div>
-            <a
-              href="https://github.com/abdullah-tanriverdi"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-10 h-10 rounded-xl bg-card border border-border flex items-center justify-center text-muted hover:text-foreground hover:border-primary/50 transition-all"
-            >
-              <Github size={20} />
-            </a>
-          </div>
+          <a
+            href="https://github.com/abdullah-tanriverdi"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="w-10 h-10 rounded-xl bg-card border border-border flex items-center justify-center text-muted hover:text-foreground hover:border-primary/50 transition-all"
+          >
+            <Github size={20} />
+          </a>
         </div>
       </header>
 
@@ -181,38 +175,7 @@ export default function Home() {
           )}
         </section>
 
-        {/* Features - Compact */}
-        <section className="max-w-6xl mx-auto px-6 py-8">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 fade-in stagger-2">
-            <div className="glass rounded-xl p-5 flex items-start gap-4 hover-lift">
-              <div className="w-10 h-10 rounded-lg bg-blue-500/10 flex items-center justify-center shrink-0">
-                <Shield size={20} className="text-blue-400" />
-              </div>
-              <div>
-                <h3 className="font-semibold text-foreground mb-1 text-sm">Güvenlik Analizi</h3>
-                <p className="text-xs text-muted">SQL injection, XSS ve güvenlik açıklarını tespit edin.</p>
-              </div>
-            </div>
-            <div className="glass rounded-xl p-5 flex items-start gap-4 hover-lift">
-              <div className="w-10 h-10 rounded-lg bg-green-500/10 flex items-center justify-center shrink-0">
-                <Zap size={20} className="text-green-400" />
-              </div>
-              <div>
-                <h3 className="font-semibold text-foreground mb-1 text-sm">Performans Kontrolü</h3>
-                <p className="text-xs text-muted">Bellek sızıntıları ve darboğazları bulun.</p>
-              </div>
-            </div>
-            <div className="glass rounded-xl p-5 flex items-start gap-4 hover-lift">
-              <div className="w-10 h-10 rounded-lg bg-purple-500/10 flex items-center justify-center shrink-0">
-                <Sparkles size={20} className="text-purple-400" />
-              </div>
-              <div>
-                <h3 className="font-semibold text-foreground mb-1 text-sm">Akıllı Öneriler</h3>
-                <p className="text-xs text-muted">Kişiselleştirilmiş iyileştirme tavsiyeleri alın.</p>
-              </div>
-            </div>
-          </div>
-        </section>
+
       </div>
 
       {/* Footer */}
