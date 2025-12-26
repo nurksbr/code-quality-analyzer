@@ -1,36 +1,124 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AI Destekli Kod Kalite Analizörü
 
-## Getting Started
+Modern, karanlık tema destekli bir web uygulaması ile kodunuzu yapay zeka kullanarak analiz edin.
 
-First, run the development server:
+## 🚀 Özellikler
 
+- **Drag & Drop Dosya Yükleme**: Kod dosyalarınızı sürükleyip bırakın
+- **AI Destekli Analiz**: GPT-4 Turbo ile detaylı kod incelemesi
+- **Kapsamlı Raporlama**: 
+  - Genel kalite puanı (0-100)
+  - Özet değerlendirme
+  - Tespit edilen sorunlar (hata/uyarı)
+  - İyileştirme önerileri
+- **Modern Arayüz**: Karanlık tema, animasyonlar ve responsive tasarım
+
+## 📋 Gereksinimler
+
+- Node.js 18+ 
+- npm veya yarn
+- OpenAI API anahtarı
+
+## 🛠️ Kurulum
+
+1. Bağımlılıkları yükleyin:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. `.env.local` dosyası oluşturun ve OpenAI API anahtarınızı ekleyin:
+```bash
+# .env.local dosyası oluşturun
+touch .env.local
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Dosya içeriği:
+```env
+OPENAI_API_KEY=your_openai_api_key_here
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+> **Not**: OpenAI API anahtarını [OpenAI Platform](https://platform.openai.com/api-keys) adresinden alabilirsiniz.
 
-## Learn More
+3. Geliştirme sunucusunu başlatın:
+```bash
+npm run dev
+```
 
-To learn more about Next.js, take a look at the following resources:
+4. Tarayıcınızda [http://localhost:3000](http://localhost:3000) adresini açın.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📁 Desteklenen Dosya Formatları
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- JavaScript (.js, .jsx)
+- TypeScript (.ts, .tsx)
+- Python (.py)
+- Java (.java)
+- C/C++ (.c, .cpp)
+- C# (.cs)
+- Go (.go)
+- Ruby (.rb)
+- PHP (.php)
+- Swift (.swift)
+- Kotlin (.kt)
+- Rust (.rs)
+- Vue (.vue)
+- HTML/CSS (.html, .css, .scss)
+- SQL (.sql)
 
-## Deploy on Vercel
+## 🏗️ Proje Yapısı
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```
+code-quality-analyzer/
+├── app/
+│   ├── api/
+│   │   └── analyze/
+│   │       └── route.ts      # OpenAI API entegrasyonu
+│   ├── globals.css           # Global stiller
+│   ├── layout.tsx            # Root layout
+│   └── page.tsx              # Ana sayfa
+├── components/
+│   ├── Dashboard.tsx         # Analiz sonuçları
+│   ├── FileUploader.tsx      # Dosya yükleme bileşeni
+│   ├── LoadingAnimation.tsx  # Yükleme animasyonu
+│   └── ScoreCircle.tsx       # Dairesel skor göstergesi
+├── types/
+│   └── analysis.ts           # TypeScript tipleri
+└── .env.local                # Ortam değişkenleri (oluşturmanız gerekiyor)
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🔒 Güvenlik
+
+- API anahtarları sunucu tarafında saklanır
+- Kullanıcı kodları kalıcı olarak saklanmaz
+- Tüm API istekleri HTTPS üzerinden yapılır
+
+## 📝 API Yanıt Formatı
+
+```json
+{
+  "score": 85,
+  "summary": "Kod genel olarak iyi yapılandırılmış...",
+  "issues": [
+    {
+      "type": "warning",
+      "line": 15,
+      "message": "Değişken ismi daha açıklayıcı olabilir"
+    }
+  ],
+  "suggestions": [
+    "Error handling eklenebilir",
+    "Fonksiyonlar daha küçük parçalara bölünebilir"
+  ]
+}
+```
+
+## 🎨 Teknolojiler
+
+- [Next.js 15](https://nextjs.org/) - React Framework
+- [TypeScript](https://www.typescriptlang.org/) - Tip güvenliği
+- [Tailwind CSS](https://tailwindcss.com/) - Stil
+- [Lucide React](https://lucide.dev/) - İkonlar
+- [OpenAI API](https://openai.com/) - AI analizi
+
+## 📄 Lisans
+
+MIT
